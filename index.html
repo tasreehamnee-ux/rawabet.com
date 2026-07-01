@@ -10,7 +10,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-
+        
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -20,7 +20,7 @@
             align-items: center;
             padding: 20px;
         }
-
+        
         .container {
             background: rgba(255, 255, 255, 0.95);
             border-radius: 20px;
@@ -30,19 +30,19 @@
             width: 100%;
             text-align: center;
         }
-
+        
         h1 {
             color: #333;
             margin-bottom: 10px;
             font-size: 28px;
         }
-
+        
         .subtitle {
             color: #777;
             margin-bottom: 40px;
             font-size: 14px;
         }
-
+        
         .link-card {
             display: flex;
             align-items: center;
@@ -55,14 +55,14 @@
             transition: all 0.3s ease;
             border: 2px solid transparent;
         }
-
+        
         .link-card:hover {
             transform: translateY(-3px);
             box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
             border-color: #667eea;
             background: #fff;
         }
-
+        
         .icon {
             width: 50px;
             height: 50px;
@@ -74,52 +74,73 @@
             margin-left: 15px;
             color: white;
             font-size: 20px;
+            flex-shrink: 0;
         }
-
+        
         .link-info {
             text-align: right;
             flex: 1;
+            min-width: 0;
         }
-
+        
         .link-title {
             font-weight: 700;
             font-size: 16px;
             margin-bottom: 4px;
         }
-
+        
         .link-url {
             font-size: 12px;
             color: #888;
             word-break: break-all;
         }
-
+        
         .arrow {
             color: #667eea;
             font-size: 20px;
             margin-right: 10px;
+            flex-shrink: 0;
         }
     </style>
 <base target="_blank">
 </head>
 <body>
     <div class="container">
-        <h1> روابط النظام</h1>
+        <h1>🚀 روابط النظام</h1>
         <p class="subtitle">انقر على الرابط للانتقال إلى الصفحة المطلوبة</p>
-
+        
         <a href="https://hdor-in.vercel.app/admin" target="_blank" class="link-card">
             <div class="icon">⚙️</div>
             <div class="link-info">
-                <div class="link-title">لوحة الإدارة</div>
+                <div class="link-title">لوحة الإدارة - HDOR</div>
                 <div class="link-url">hdor-in.vercel.app/admin</div>
             </div>
             <div class="arrow">←</div>
         </a>
-
+        
+        <a href="https://hdor-in.vercel.app/" target="_blank" class="link-card">
+            <div class="icon">🏠</div>
+            <div class="link-info">
+                <div class="link-title">الرئيسية - HDOR</div>
+                <div class="link-url">hdor-in.vercel.app</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+        
         <a href="https://insh-com.vercel.app/dashboard.html" target="_blank" class="link-card">
             <div class="icon">📊</div>
             <div class="link-info">
-                <div class="link-title">لوحة التحكم</div>
+                <div class="link-title">لوحة التحكم - INSH</div>
                 <div class="link-url">insh-com.vercel.app/dashboard.html</div>
+            </div>
+            <div class="arrow">←</div>
+        </a>
+        
+        <a href="https://insh-com.vercel.app/index.html" target="_blank" class="link-card">
+            <div class="icon">🌐</div>
+            <div class="link-info">
+                <div class="link-title">الرئيسية - INSH</div>
+                <div class="link-url">insh-com.vercel.app/index.html</div>
             </div>
             <div class="arrow">←</div>
         </a>
